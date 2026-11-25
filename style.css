@@ -1,0 +1,35 @@
+/* Simple CSS for a student portfolio */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f4f6f8; color: #222; }
+header { background: white; padding: 18px 7%; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #ddd; }
+header h2 { margin: 0; color: #245b8f; }
+nav a { color: #222; text-decoration: none; margin-left: 16px; }
+nav a:hover { color: #245b8f; text-decoration: underline; }
+.home { min-height: 75vh; padding: 90px 10%; background: #e7f0f8; }
+.home p { max-width: 600px; line-height: 1.7; }
+.small-heading { color: #245b8f; font-weight: bold; letter-spacing: 2px; }
+h1 { font-size: 36px; margin-bottom: 10px; }
+h3 { color: #245b8f; }
+.button, button { display: inline-block; background: #245b8f; color: white; padding: 10px 18px; text-decoration: none; border: 0; border-radius: 4px; cursor: pointer; }
+.button:hover, button:hover { background: #173e63; }
+.content { width: 80%; max-width: 850px; min-height: 75vh; margin: 35px auto; }
+.content p { line-height: 1.7; }
+.card { background: white; padding: 18px; margin: 15px 0; border: 1px solid #ddd; border-radius: 5px; }
+.card h3 { margin-top: 0; }
+.card a { color: #245b8f; }
+form { background: white; padding: 20px; border: 1px solid #ddd; border-radius: 5px; margin: 20px 0; }
+label { display: block; margin: 12px 0 6px; }
+input, textarea { width: 100%; padding: 10px; border: 1px solid #bbb; border-radius: 4px; font-family: Arial, sans-serif; }
+textarea { resize: vertical; }
+form button { margin-top: 15px; }
+.success { background: #e4f4e7; padding: 10px; border: 1px solid #9ac9a2; }
+.note { color: #555; font-size: 14px; }
+footer { background: white; text-align: center; padding: 12px; border-top: 1px solid #ddd; }
+@media screen and (max-width: 700px) {
+    header { display: block; text-align: center; }
+    nav { margin-top: 15px; line-height: 2.2; }
+    nav a { margin: 0 6px; }
+    h1 { font-size: 29px; }
+    .content { width: 90%; }
+    .home { padding: 60px 7%; }
+}
